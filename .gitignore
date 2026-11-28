@@ -1,0 +1,14 @@
+.build/
+dist/
+release/
+.swiftpm/
+*.xcodeproj
+.DS_Store
+# Secrets never belong in the repo. Sidekick keeps API keys in the macOS Keychain.
+.env
+.env.*
+*.p12
+*.p8
+*.cer
+*.mobileprovision
+notary-*.json
