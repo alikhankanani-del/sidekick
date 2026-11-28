@@ -1,0 +1,19 @@
+name: Feature request
+description: An idea that would make Sidekick more useful
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation, not the solution. "When I'm in Figma I want to…"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Sidekick help?
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today instead?

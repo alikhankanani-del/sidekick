@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or "how do I…?"
+    url: https://github.com/alikhankanani-del/sidekick/discussions
+    about: Ask in Discussions, other people probably wonder the same thing.
+  - name: Security problem
+    url: https://github.com/alikhankanani-del/sidekick/security/advisories/new
+    about: Report it privately, please.
